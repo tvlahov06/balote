@@ -23,40 +23,6 @@
       ]
     }
   ],
-  "matches": [
-    {
-      "id": "1792345151372",
-      "date": "2026-10-18",
-      "team1id": 1,
-      "team2id": 2,
-      "location": "Test",
-      "note": "Nije se odigralo - samo test",
-      "format": 2,
-      "partije": [
-        [
-          16,
-          8
-        ],
-        [
-          8,
-          16
-        ]
-      ],
-      "score1": 1,
-      "score2": 1,
-      "players1": [
-        "Darko",
-        "Kavajin",
-        "Gazi",
-        "Tomo"
-      ],
-      "players2": [
-        "Andi",
-        "Ante",
-        "Marin",
-        "Puljić"
-      ]
-    }
-  ],
-  "updatedAt": "2026-12-29T21:58:40.503Z"
+  "matches": [],
+  "updatedAt": "2026-12-29T21:58:48.018Z"
 }
